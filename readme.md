@@ -1,4 +1,4 @@
-```markdown
+I'm```markdown
 # Statistical Analysis of the Awareness and Utilization of Counselling Services among Students at the University of Dar es Salaam
 
 ## Overview
@@ -162,7 +162,7 @@ University of Dar es Salaam
 
 If you use this work, please cite it as:
 
-> Ngatunga, V. T., Magoge, A. R., & Mnemwa, A. M. (2026). *Statistical Analysis of the Awareness and Utilization of Counselling Services among Students at the University of Dar es Salaam*. Bachelor of Science in Mathematical Statistics, University of Dar es Salaam.
+> Ngatunga, V. T., Magoge, A. R., & Mnemwa, A. M. (2026). *Statistical Analysis of the Awareness and Utilization of Counselling Services among Students at the University of Dar es Salaam*. Bachelor of Science in Mathematics and  Statistics, University of Dar es Salaam.
 
 ---
 
